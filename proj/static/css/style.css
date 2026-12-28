@@ -1,0 +1,12 @@
+ li{
+ color:blue;
+ font-size:18px;
+ font-family:Arial,sans-serif;
+ font-weignt:bold;
+ font-style:italic; /* styling info */
+ trsansition:transform 0.5s ease
+ }
+ li:hover{
+ transform:rotate(-5deg);
+ color:red
+ }
